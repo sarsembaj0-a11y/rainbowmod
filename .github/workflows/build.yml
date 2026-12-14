@@ -12,8 +12,8 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 9.2.0
-      - run: unzip rainbowmod-1.21.11.zip && cd rainbowmod && gradle build
+      - run: unzip rainbowmods-1.21.11.zip && cd ModsRainbow && gradle build
       - uses: actions/upload-artifact@v4
         with:
           name: mod
-          path: rainbowmod/build/libs/*.jar
+          path: ModsRainbow/build/libs/*.jar
